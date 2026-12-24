@@ -1,0 +1,1 @@
+{"description":"다이어트 레시피 모음 - 냉장고 재료로 만들 수 있는 레시피 찾기","engines":{"node":">=18"},"main":"server.js","name":"diet-recipe-app","scripts":{"start":"node server.js"},"version":"1.0.0"}

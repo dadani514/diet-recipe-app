@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: diet-recipe-app
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start

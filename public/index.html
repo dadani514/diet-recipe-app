@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다이어트 레시피 모음</title>
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><h1>다이어트 레시피 모음</h1>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="레시피·재료 검색">
+  <button id="viewBtn" type="button">목록보기</button>
+  <button id="addBtn" type="button" class="primary">레시피 추가</button>
+</div></header>
+
+<section class="fridge">
+  <h2>냉장고 재료 <small>있는 것만 켜주세요</small></h2>
+  <div id="seasonings" class="chips"></div>
+  <div id="fridgeItems" class="chips"></div>
+  <form id="fridgeForm"><input id="fridgeInput" placeholder="재료 추가 (예: 두부)"><button>추가</button></form>
+</section>
+
+<p id="count"></p>
+<main id="list" class="grid"></main>
+
+<dialog id="detail"></dialog>
+
+<dialog id="addDialog">
+  <div class="tabs">
+    <button id="tabLink" class="on" type="button">링크로 추가</button>
+    <button id="tabManual" type="button">직접 입력</button>
+  </div>
+  <div id="linkPane">
+    <p>릴스나 레시피 페이지 링크를 붙여넣으면 자동으로 정리해요.<br>
+    <small>인스타그램은 캡션을 못 가져올 수 있어요. 그때는 직접 입력에 캡션을 붙여넣어 주세요.</small></p>
+    <input id="linkInput" placeholder="https://...">
+    <button id="importBtn" class="primary" type="button">불러오기</button>
+    <p id="importMsg"></p>
+  </div>
+  <form id="manualForm" hidden>
+    <label>제목<input name="title" required></label>
+    <label>재료 (한 줄에 하나)<textarea name="ingredients" rows="5"></textarea></label>
+    <label>만드는 순서 (한 줄에 하나)<textarea name="steps" rows="5"></textarea></label>
+    <label>소스<input name="sauce"></label>
+    <label>조리 시간(분)<input name="minutes" type="number" min="1"></label>
+    <label>칼로리(kcal)<input name="calories" type="number" min="1"></label>
+    <label>출처<input name="source" placeholder="@계정 또는 사이트 이름"></label>
+    <label>원본 링크<input name="sourceUrl" placeholder="https://..."></label>
+    <label>사진 주소<input name="photo" placeholder="https://... (선택)"></label>
+    <button class="primary">저장</button>
+  </form>
+  <button id="closeAdd" type="button">닫기</button>
+</dialog>
+
+<script src="/app.js"></script>
+</body></html>

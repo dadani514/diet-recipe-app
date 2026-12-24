@@ -1,0 +1,28 @@
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'Apple SD Gothic Neo',sans-serif;margin:0;background:#f6f8f3;color:#1d2b1d}
+header,.fridge,#count{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:24px;margin:8px 0 12px}.toolbar{display:flex;gap:8px;flex-wrap:wrap}
+input,textarea{padding:10px;border:1px solid #c9d6c5;border-radius:10px;font:inherit;width:100%}
+.toolbar input{flex:1;min-width:180px;width:auto}
+button{padding:10px 14px;border:1px solid #c9d6c5;border-radius:10px;background:#fff;cursor:pointer;font:inherit}
+button.primary{background:#1f6b3a;color:#fff;border-color:#1f6b3a}
+.fridge{background:#fff;border-radius:16px;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;border:1px solid #c9d6c5;background:#eef3ea}
+.chip.off{opacity:.45}.chip button{padding:2px 8px;border-radius:999px}
+.switch{width:36px;height:20px;border-radius:999px;background:#bbb;position:relative;border:none;padding:0}
+.switch::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.15s}
+.switch.on{background:#1f6b3a}.switch.on::after{left:18px}
+#fridgeForm{display:flex;gap:8px}#fridgeForm input{flex:1}
+main{max-width:960px;margin:0 auto;padding:0 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:#fff;border-radius:16px;overflow:hidden;cursor:pointer;border:2px solid transparent}
+.card.ready{border-color:#1f6b3a}
+.card img,.thumb{width:100%;height:150px;object-fit:cover;background:#e3efe0;display:flex;align-items:center;justify-content:center;font-size:40px;color:#1f6b3a}
+.card .body{padding:12px}.card h3{margin:0 0 6px;font-size:17px}
+.ok{color:#1f6b3a;font-weight:700}.miss{color:#b3541e}
+small{color:#667}
+.list{display:flex;flex-direction:column;gap:10px}
+.list .card{display:flex}.list .card img,.list .thumb{width:110px;height:110px;flex:none}
+dialog{border:none;border-radius:16px;max-width:560px;width:92vw;padding:20px}
+dialog label{display:block;margin:10px 0}dialog img{width:100%;border-radius:12px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs .on{background:#1f6b3a;color:#fff}
